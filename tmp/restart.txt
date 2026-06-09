@@ -1,0 +1,2 @@
+# Restart trigger - updated to force Phusion Passenger to reload the app.
+# Timestamp: 2026-05-27T11:33:00Z - Fix: seller env no longer steals process.env.PORT

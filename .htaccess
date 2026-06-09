@@ -1,0 +1,8 @@
+# Basic .htaccess for Node.js Application Reverse Proxy
+DirectoryIndex disabled
+RewriteEngine On
+
+# Forward all requests to Admin API running on Port 5000
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ http://127.0.0.1:5000/$1 [P,L]
